@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vinted Deals</title>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#f4f3ef">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Vinted Deals">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="stylesheet" href="style.css">
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+<div class="app">
+  <div class="ban" id="ban"><div id="bhd"><i id="bic" class="ti"></i> <b id="bti"></b></div><div id="bt"></div></div>
+  <div class="toast" id="ts"></div>
+
+  <header class="hd">
+    <b id="ht">Bonnes affaires</b>
+    <span id="hs" class="pill b-ok t-ok">Actif</span>
+    <button class="rb plus" id="hplus" aria-label="Importer un lien Vinted"><i class="ti ti-plus"></i></button>
+  </header>
+
+  <main class="body" id="body">
+    <section class="scr on" id="s0">
+      <div class="chips" id="flt">
+        <span class="f on" data-f="all">Toutes</span><span class="f" data-f="top">Top</span>
+        <span class="f" data-f="drop">Baisses</span><span class="f" data-f="fav"><i class="ti ti-heart"></i> Favoris</span>
+      </div>
+      <div id="dl"></div>
+    </section>
+    <section class="scr" id="s1">
+      <div class="sub" id="slim" style="margin-bottom:8px"></div>
+      <div id="srl"></div>
+      <div class="cd">
+        <input id="ns" type="text" placeholder="Nouvelle recherche, ex : Adidas Samba">
+        <input id="np" type="number" inputmode="decimal" placeholder="Prix max en € (facultatif)">
+        <button class="btn pri" id="add">Ajouter</button>
+      </div>
+    </section>
+    <section class="scr" id="s2"><div id="ac"></div></section>
+    <section class="scr" id="s3"><div id="sc"></div></section>
+    <section class="scr" id="s4"><div id="st"></div></section>
+  </main>
+
+  <div class="mini" id="mini"><i class="ti ti-radar-2"></i><span>Scan actif</span><span class="r" id="cd">…</span></div>
+  <nav class="bar" id="bar">
+    <div class="sel" id="sel"></div>
+    <div class="tbs">
+      <div class="tb on"><i class="ti ti-flame"></i>Accueil</div>
+      <div class="tb"><i class="ti ti-search"></i>Recherches</div>
+      <div class="tb"><i class="ti ti-shopping-bag"></i>Achats<span class="bdt" id="bga"></span></div>
+      <div class="tb"><i class="ti ti-coin-euro"></i>Stats</div>
+      <div class="tb"><i class="ti ti-settings"></i>Réglages</div>
+    </div>
+  </nav>
+
+  <div class="ov" id="art">
+    <div class="ovh"><button class="rb" id="aback" aria-label="Retour"><i class="ti ti-arrow-left"></i></button><b>Annonce</b></div>
+    <div class="ovb" id="artb"></div>
+  </div>
+
+  <div class="ov" id="imp">
+    <div class="ovh"><button class="rb" id="iback" aria-label="Retour"><i class="ti ti-arrow-left"></i></button><b>Importer un lien Vinted</b></div>
+    <div class="ovb">
+      <div class="cd">
+        <b class="t13">Colle un lien Vinted</b>
+        <input id="iu" type="text" placeholder="https://www.vinted.fr/items/...">
+        <div class="err" id="ie"></div>
+        <button class="btn pri" id="igo">Analyser</button>
+      </div>
+      <div id="ir"></div>
+    </div>
+  </div>
+
+  <div class="ov" id="plans">
+    <div class="ovh"><button class="rb" id="pback" aria-label="Retour"><i class="ti ti-arrow-left"></i></button><b>Choisir une offre</b></div>
+    <div class="ovb" id="pb"></div>
+  </div>
+
+  <div class="ov on" id="login">
+    <div class="ovb center">
+      <div class="logo"><i class="ti ti-radar-2"></i></div>
+      <b class="big">Vinted Deals</b>
+      <p class="sub">Trouve les bonnes affaires avant les autres</p>
+      <div id="gwrap"><div id="gbtn" style="display:flex;justify-content:center;margin:8px 0"></div><div class="or">ou</div></div>
+      <div class="seg" id="lt"><div class="on" data-l="login">Connexion</div><div data-l="signup">Créer un compte</div></div>
+      <input id="nm" type="text" placeholder="Prénom" style="display:none">
+      <input id="em" type="email" placeholder="Email" autocomplete="email">
+      <input id="pw" type="password" placeholder="Mot de passe (8 caractères min.)" autocomplete="current-password">
+      <div class="err" id="le"></div>
+      <button class="btn pri" id="lgo">Se connecter</button>
+    </div>
+  </div>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
